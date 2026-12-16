@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:35:12Z",
+  "updated": "2026-12-16T09:56:37Z",
   "data": {
     "nasdaq": {
       "symbol": "^IXIC",
@@ -28,9 +28,9 @@
     "dxy": {
       "symbol": "DX-Y.NYB",
       "session_date": "2026-12-16",
-      "close": 106.26,
+      "close": 106.21,
       "prev_close": 105.92,
-      "change_pct": 0.32,
+      "change_pct": 0.28,
       "final": false
     }
   }
