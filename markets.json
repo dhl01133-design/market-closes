@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:53:29Z",
+  "updated": "2026-12-17T02:44:37Z",
   "data": {
     "nasdaq": {
       "symbol": "^IXIC",
@@ -19,18 +19,18 @@
     },
     "qld": {
       "symbol": "QLD",
-      "session_date": "2026-12-15",
-      "close": 66.07,
-      "prev_close": 67.25,
-      "change_pct": -1.75,
+      "session_date": "2026-12-16",
+      "close": 68.65,
+      "prev_close": 66.07,
+      "change_pct": 3.9,
       "final": true
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "session_date": "2026-12-16",
-      "close": 106.49,
-      "prev_close": 105.72,
-      "change_pct": 0.73,
+      "close": 106.47,
+      "prev_close": 106.62,
+      "change_pct": -0.14,
       "final": true
     }
   }
