@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-17T02:44:37Z",
+  "updated": "2026-12-18T00:55:06Z",
   "data": {
     "nasdaq": {
       "symbol": "^IXIC",
-      "session_date": "2026-12-16",
-      "close": 23448.5,
-      "prev_close": 23106.43,
-      "change_pct": 1.48,
+      "session_date": "2026-12-17",
+      "close": 24420.18,
+      "prev_close": 23448.5,
+      "change_pct": 4.14,
       "final": true
     },
     "sp500": {
       "symbol": "^GSPC",
-      "session_date": "2026-12-16",
-      "close": 6974.08,
-      "prev_close": 6893.46,
-      "change_pct": 1.17,
+      "session_date": "2026-12-17",
+      "close": 7196.6,
+      "prev_close": 6974.08,
+      "change_pct": 3.19,
       "final": true
     },
     "qld": {
       "symbol": "QLD",
-      "session_date": "2026-12-16",
-      "close": 68.65,
-      "prev_close": 66.07,
-      "change_pct": 3.9,
+      "session_date": "2026-12-17",
+      "close": 74.78,
+      "prev_close": 68.65,
+      "change_pct": 8.93,
       "final": true
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
-      "session_date": "2026-12-16",
-      "close": 106.47,
+      "session_date": "2026-12-17",
+      "close": 106.04,
       "prev_close": 106.62,
-      "change_pct": -0.14,
+      "change_pct": -0.54,
       "final": true
     }
   }
