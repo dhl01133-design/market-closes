@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:38:05Z",
+  "updated": "2026-12-25T02:44:20Z",
   "data": {
     "nasdaq": {
       "symbol": "^IXIC",
@@ -19,10 +19,10 @@
     },
     "qld": {
       "symbol": "QLD",
-      "session_date": "2026-12-23",
-      "close": 77.05,
-      "prev_close": 75.39,
-      "change_pct": 2.2,
+      "session_date": "2026-12-24",
+      "close": 77.81,
+      "prev_close": 77.05,
+      "change_pct": 0.99,
       "final": true
     },
     "dxy": {
